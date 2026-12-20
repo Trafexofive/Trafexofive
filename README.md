@@ -1,84 +1,45 @@
 # Mohamed Ali Lamkadmi
-### GODSPEED
 
-**Systems programmer. Compiler tinkerer. Infrastructure builder.**
+Solo systems engineer in Morocco. I build agent harnesses, terminal UIs and small languages, mostly in C and C++, and I run everything I use on my own bare-metal Arch machines. No cloud.
 
-![C](https://img.shields.io/badge/C-00599C?style=flat&logo=c&logoColor=white)
-![C++](https://img.shields.io/badge/C++-%2300599C.svg?style=flat&logo=c%2B%2B&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
-![Rust](https://img.shields.io/badge/Rust-000000?style=flat&logo=rust&logoColor=white)
-![Go](https://img.shields.io/badge/Go-00ADD8?style=flat&logo=go&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=flat&logo=openjdk&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white)
+Long game: a game studio in Morocco.
 
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat&logo=fastapi&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=flat&logo=postgresql&logoColor=white)
-![SQLite](https://img.shields.io/badge/SQLite-07405E?style=flat&logo=sqlite&logoColor=white)
-![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat&logo=redis&logoColor=white)
-![Neo4j](https://img.shields.io/badge/Neo4j-008CC1?style=flat&logo=neo4j&logoColor=white)
+## Main work
 
-![Arch Linux](https://img.shields.io/badge/OS-Arch_Linux-1793D1?style=flat&logo=arch-linux&logoColor=white)
-![Self Hosted](https://img.shields.io/badge/Self_Hosted-100%25-green)
-![Bare Metal](https://img.shields.io/badge/Bare_Metal-No_Cloud-orange)
+**[LEVIATHAN](https://github.com/Trafexofive/leviathan)** · C++17 · active
+Agent harness for long-running coding work. The model speaks a structured XML action protocol and the runtime owns every tool result, so the model can't forge one. Agents, tools and workflows are YAML manifests. Exec runs under a bubblewrap sandbox, sessions resume and fork with a sub-agent tree, and `leviathan serve` exposes REST, SSE, WebSocket and an OpenAI-compatible endpoint. Terminal UI on inkcell. My entry for the SubQ Contextmaxxing competition (Dec 2026).
 
----
+**[CORTEX MK3](https://github.com/Trafexofive/agent-lib-cpp)** · C++17 · superseded by LEVIATHAN
+The agent runtime LEVIATHAN grew out of: streaming XML protocol parser, multi-provider backends (DeepSeek, OpenRouter, xAI, Groq, llama.cpp, Ollama, …), sandboxed tools, sub-agents, session dumps for post-mortems.
 
-## Featured Projects
+**[Smelt](https://github.com/Trafexofive/smelt)** · C++98 · MVP
+Statically typed, GC-managed language that transpiles to readable C. Type inference, instances with methods and constructors, operator overloading, modules, and a stdlib with threads and channels. One CLI: `check`, `emit`, `build`, `run`, `new`, `bind` (extern stubs from C headers).
 
-### [Satori](https://github.com/Trafexofive/satori)
-**From-scratch language interpreter in C** — bytecode VM, static typing, modules, arithmetic, and control flow. Core interpreter working, under active development. *"You just have to write your own language at some point."*
+**[Satori](https://github.com/Trafexofive/satori)** · C99 · alpha
+Statically typed scripting language: lexer, parser, typechecker, bytecode VM. The core runs; a good part of the language is still on paper.
 
-### [Smelt](https://github.com/Trafexofive/smelt)
-**Statically typed, GC-managed language that transpiles to clean C.** Type inference, instance methods, generics, standard library. A from-scratch compiler written entirely in C++.
+**[DeepSearchStack](https://github.com/Trafexofive/DeepSearchStack)** · Python, Go · last commit Nov 2026
+Self-hosted search and synthesis. Federates 13 search providers with reciprocal rank fusion, renders pages with Playwright, stores them in a SQLite FTS5 warehouse with SimHash near-dedup, and writes cited answers through a provider-agnostic LLM gateway. Go CLI and TUI on top.
 
-### [agent-lib-cpp](https://github.com/Trafexofive/agent-lib-cpp)
-**C++17 agent runtime for DeepSeek-class LLMs.** Custom protocol parser, streaming TUI with markdown rendering, inference provider abstraction, tool dispatch with sandbox enforcement, feed engine, and server mode. Built from scratch — no agent frameworks, no bloat.
+## Also on the bench
 
-### [Second Brain Stack](https://github.com/Trafexofive/second-brain-stack)
-**Self-hosted knowledge management** with AI-powered semantic search, knowledge graphs, and RAG pipelines. FastAPI microservices, ChromaDB vector store, Neo4j graphs. Data-sovereign alternative to Notion/Obsidian.
-
-### [DeepSearchStack](https://github.com/Trafexofive/DeepSearchStack)
-**Multi-stage search & synthesis pipeline** — 13 search providers across 8 domains, TF-IDF ranking, full-page extraction (crawl4ai), ChromaDB + SQLite FTS5 storage, LLM-powered synthesis with citations. Docker-native, 14 services, Python SDK.
-
----
-
-## Tech Stack
-
-| Category | Technologies |
+| | |
 |---|---|
-| **Languages** | C, C++17, Python, Rust, Go, TypeScript, Java, Lua, Bash |
-| **Infrastructure** | Docker / Compose, Arch Linux, bare metal, Nginx, WireGuard, systemd |
-| **Databases** | PostgreSQL, SQLite (FTS5), Redis, Neo4j, ChromaDB |
-| **AI / LLM** | DeepSeek, Groq, OpenRouter, OpenAI API, OpenCode, RAG pipelines, sentence-transformers, embedding models |
-| **Web / API** | FastAPI (Uvicorn), Next.js, Astro, HTMX, Pydantic, SQLModel |
-| **Terminal** | Neovim, Textual (TUI framework), Rich, Readline |
-| **Build / Tooling** | GNU Make, GCC/G++, Clang, CMake, Git, GDB, pytest, pip, npm |
-| **ML & Media** | CUDA, PyTorch, FFmpeg, Playwright, crawl4ai, NeoForge, Fabric (Minecraft) |
+| [GhostLib](https://github.com/Trafexofive/GhostLib) + [FactoryCore](https://github.com/Trafexofive/FactoryCore) | NeoForge 1.21.1 mods. Factorio-style construction drones that physically build and tear down blueprints, plus multiblock machines. Work in progress. |
+| [aart](https://github.com/Trafexofive/aart) | ASCII animation editor for the terminal, Go + Bubbletea, vim-style modes, GIF import. |
+| [atelier](https://github.com/Trafexofive/open-design-infra) | Infinite-canvas design board with an agent in the loop, stdlib Python and vanilla JS, every change an event in SQLite. |
+| [nvim.config](https://github.com/Trafexofive/nvim.config) | My Neovim, in Lua, kept up since 2024. |
+
+Roots: the 42 curriculum, in C. A bash-like [shell](https://github.com/Trafexofive/minishell), a [raycaster](https://github.com/Trafexofive/cub3d), a containerised [stack from scratch](https://github.com/Trafexofive/inception-42).
+
+## How I work
+
+C and C++ first (C++11 unless something newer pays for itself), Python and Bash for glue, Go, Lua or Java where they fit. GNU Make, GCC and Clang, Neovim, git on the CLI. Deploys are bare metal and systemd units. At home I self-host git (Gitea), mail (Postfix, Dovecot, rspamd), DNS (AdGuard), VPN (WireGuard) and Nginx in front of all of it.
+
+If I can't explain it at the system level, I don't run it.
 
 ---
 
-## Self-Hosted Infrastructure
+[lamkadmi.misc@gmail.com](mailto:lamkadmi.misc@gmail.com) · open to systems-level projects and interesting hackathons.
 
-Running on my own hardware:
-
-**Core:** Email (Postfix, Dovecot, rspamd) · Git (Gitea) · Proxy (Nginx) · DNS/Ad-block (AdGuard) · VPN (WireGuard)  
-**Media:** Navidrome (music) · Audiobookshelf · YouTube archiving (yt-dlp)  
-**Development:** Build servers · Container registry · Package mirrors · Test labs
-
-All managed as code. All understood at the system level.
-
----
-
-## Research Interests
-
-Systems architecture and emergent complexity, LLM agent orchestration, compiler design, performance optimization at scale, low-level systems programming, and security.
-
----
-
-*Dependencies are technical debt. Complexity is justified only when it enables emergent capabilities. Production is the only environment that teaches truth.*
-
----
-
-**Contact:** [GitHub](https://github.com/Trafexofive) · lamkadmi.misc@gmail.com  
-Open to SWE roles, systems-level projects, and interesting hackathons.
+GODSPEED.
