@@ -1,12 +1,31 @@
 # CleverLord
 
-Mohamed Ali Lamkadmi. Systems programmer and solo indie dev. C, C++ and Python, Arch on bare metal, and a terminal before a dashboard.
+**Systems programmer. I write the layer underneath: languages, terminal engines, agent runtimes, and the servers they run on.**
 
-I build things from scratch to learn how they work, and small tools that do one job and tell you when they fail.
+Mohamed Ali Lamkadmi, solo indie dev. Mostly C, C++ and Python, on Arch and bare metal.
 
-## Data tools
+## What I've built
 
-Five small paid tools on [Apify](https://apify.com/cleverlord). If a row fails, you see why and you don't pay for it.
+**LEVIATHAN**: an AI agent runtime in C++17, close to 1,000 commits since June 2026.<br>
+It has its own tool protocol, streaming, sub-agents, resumable sessions, an HTTP and WebSocket server, and sandboxed command execution with bubblewrap. It can hold a whole repository in context instead of summarising it away. No agent framework underneath.
+
+**inkcell**: the terminal UI engine LEVIATHAN runs on, also C++17.<br>
+Built like a small 2D game engine: scenes, surfaces, a tick loop and a diff renderer. No ncurses.
+
+**Smelt**: a statically typed language that compiles to C.<br>
+Lexer, parser, resolver, intermediate representation, C code generator and a garbage-collected runtime, written in C++.
+
+**Satori**: a statically typed scripting language in plain C.<br>
+Lexer, parser, type checker and a virtual machine. You just have to write your own language at some point. I went for two.
+
+**DeepSearchStack**: self-hosted search in Python and Go.<br>
+It asks many sources at once, fuses the rankings, reads the pages and answers with citations, all as separate services on one machine.
+
+I'm polishing these for release one by one. Each gets a link here when a fresh clone builds and runs.
+
+## In production
+
+Five data tools on [Apify](https://apify.com/cleverlord), designed, built and run by me, with more than 450 automated tests behind them. If a row fails, you see why and you don't pay for it.
 
 | Tool | What you get |
 |---|---|
@@ -16,22 +35,17 @@ Five small paid tools on [Apify](https://apify.com/cleverlord). If a row fails, 
 | [Website Screenshot](https://apify.com/cleverlord/website-screenshot) | Full-page pictures without cookie banners |
 | [Image to Text OCR](https://apify.com/cleverlord/image-to-text) | Text from scans, photos and PDFs |
 
-**[apify-recipes](https://github.com/Trafexofive/apify-recipes)** has a Python script for each of them: CSV in, results out.
-
-## Getting ready
-
-- **LEVIATHAN** (C++17): an agent harness and terminal UI that can keep a whole repository and session in context instead of summarising it away.
-- **DeepSearchStack** (Python, Go): self-hosted search that asks many sources at once, merges the rankings and answers with citations.
-
-They get a link here when a fresh clone builds and runs.
+Want to script them? **[apify-recipes](https://github.com/Trafexofive/apify-recipes)**: CSV in, results out.
 
 ## How I work
 
-- I run my own servers, with the config in version control.
-- I like to understand one layer below the one I'm working on.
-- Numbers get published, including the bad ones.
-- The long-term plan is a game studio.
+- **From scratch when it teaches me something**, off the shelf when it doesn't.
+- **One layer below.** I want to know what the thing under my code is doing.
+- **Self-hosted.** My own servers, with the config in version control.
+- **Measured.** I publish the numbers, including the bad ones.
+
+The long-term plan is a game studio.
 
 ## Contact
 
-lamkadmi.misc@gmail.com. Open to systems programming roles, interesting projects and hackathons.
+lamkadmi.misc@gmail.com. Open to systems programming roles, hard problems and good hackathons.
