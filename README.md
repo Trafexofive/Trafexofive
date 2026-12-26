@@ -1,84 +1,37 @@
-# Mohamed Ali Lamkadmi
-### GODSPEED
+# CleverLord
 
-**Systems programmer. Compiler tinkerer. Infrastructure builder.**
+Mohamed Ali Lamkadmi. Systems programmer and solo indie dev. C, C++ and Python, Arch on bare metal, and a terminal before a dashboard.
 
-![C](https://img.shields.io/badge/C-00599C?style=flat&logo=c&logoColor=white)
-![C++](https://img.shields.io/badge/C++-%2300599C.svg?style=flat&logo=c%2B%2B&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
-![Rust](https://img.shields.io/badge/Rust-000000?style=flat&logo=rust&logoColor=white)
-![Go](https://img.shields.io/badge/Go-00ADD8?style=flat&logo=go&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=flat&logo=openjdk&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white)
+I build things from scratch to learn how they work, and small tools that do one job and tell you when they fail.
 
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat&logo=fastapi&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=flat&logo=postgresql&logoColor=white)
-![SQLite](https://img.shields.io/badge/SQLite-07405E?style=flat&logo=sqlite&logoColor=white)
-![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat&logo=redis&logoColor=white)
-![Neo4j](https://img.shields.io/badge/Neo4j-008CC1?style=flat&logo=neo4j&logoColor=white)
+## Data tools
 
-![Arch Linux](https://img.shields.io/badge/OS-Arch_Linux-1793D1?style=flat&logo=arch-linux&logoColor=white)
-![Self Hosted](https://img.shields.io/badge/Self_Hosted-100%25-green)
-![Bare Metal](https://img.shields.io/badge/Bare_Metal-No_Cloud-orange)
+Five small paid tools on [Apify](https://apify.com/cleverlord). If a row fails, you see why and you don't pay for it.
 
----
-
-## Featured Projects
-
-### [Satori](https://github.com/Trafexofive/satori)
-**From-scratch language interpreter in C** — bytecode VM, static typing, modules, arithmetic, and control flow. Core interpreter working, under active development. *"You just have to write your own language at some point."*
-
-### [Smelt](https://github.com/Trafexofive/smelt)
-**Statically typed, GC-managed language that transpiles to clean C.** Type inference, instance methods, generics, standard library. A from-scratch compiler written entirely in C++.
-
-### [agent-lib-cpp](https://github.com/Trafexofive/agent-lib-cpp)
-**C++17 agent runtime for DeepSeek-class LLMs.** Custom protocol parser, streaming TUI with markdown rendering, inference provider abstraction, tool dispatch with sandbox enforcement, feed engine, and server mode. Built from scratch — no agent frameworks, no bloat.
-
-### [Second Brain Stack](https://github.com/Trafexofive/second-brain-stack)
-**Self-hosted knowledge management** with AI-powered semantic search, knowledge graphs, and RAG pipelines. FastAPI microservices, ChromaDB vector store, Neo4j graphs. Data-sovereign alternative to Notion/Obsidian.
-
-### [DeepSearchStack](https://github.com/Trafexofive/DeepSearchStack)
-**Multi-stage search & synthesis pipeline** — 13 search providers across 8 domains, TF-IDF ranking, full-page extraction (crawl4ai), ChromaDB + SQLite FTS5 storage, LLM-powered synthesis with citations. Docker-native, 14 services, Python SDK.
-
----
-
-## Tech Stack
-
-| Category | Technologies |
+| Tool | What you get |
 |---|---|
-| **Languages** | C, C++17, Python, Rust, Go, TypeScript, Java, Lua, Bash |
-| **Infrastructure** | Docker / Compose, Arch Linux, bare metal, Nginx, WireGuard, systemd |
-| **Databases** | PostgreSQL, SQLite (FTS5), Redis, Neo4j, ChromaDB |
-| **AI / LLM** | DeepSeek, Groq, OpenRouter, OpenAI API, OpenCode, RAG pipelines, sentence-transformers, embedding models |
-| **Web / API** | FastAPI (Uvicorn), Next.js, Astro, HTMX, Pydantic, SQLModel |
-| **Terminal** | Neovim, Textual (TUI framework), Rich, Readline |
-| **Build / Tooling** | GNU Make, GCC/G++, Clang, CMake, Git, GDB, pytest, pip, npm |
-| **ML & Media** | CUDA, PyTorch, FFmpeg, Playwright, crawl4ai, NeoForge, Fabric (Minecraft) |
+| [Website Contact Extractor](https://apify.com/cleverlord/website-contact-extractor) | Emails, phones and social links, each with the page it came from |
+| [Website Tech Stack Detector](https://apify.com/cleverlord/website-tech-stack-detector) | What a site is built with |
+| [Domain Checker](https://apify.com/cleverlord/domain-whois-checker) | Registration, expiry and availability for a list of domains |
+| [Website Screenshot](https://apify.com/cleverlord/website-screenshot) | Full-page pictures without cookie banners |
+| [Image to Text OCR](https://apify.com/cleverlord/image-to-text) | Text from scans, photos and PDFs |
 
----
+**[apify-recipes](https://github.com/Trafexofive/apify-recipes)** has a Python script for each of them: CSV in, results out.
 
-## Self-Hosted Infrastructure
+## Getting ready
 
-Running on my own hardware:
+- **LEVIATHAN** (C++17): an agent harness and terminal UI that can keep a whole repository and session in context instead of summarising it away.
+- **DeepSearchStack** (Python, Go): self-hosted search that asks many sources at once, merges the rankings and answers with citations.
 
-**Core:** Email (Postfix, Dovecot, rspamd) · Git (Gitea) · Proxy (Nginx) · DNS/Ad-block (AdGuard) · VPN (WireGuard)  
-**Media:** Navidrome (music) · Audiobookshelf · YouTube archiving (yt-dlp)  
-**Development:** Build servers · Container registry · Package mirrors · Test labs
+They get a link here when a fresh clone builds and runs.
 
-All managed as code. All understood at the system level.
+## How I work
 
----
+- I run my own servers, with the config in version control.
+- I like to understand one layer below the one I'm working on.
+- Numbers get published, including the bad ones.
+- The long-term plan is a game studio.
 
-## Research Interests
+## Contact
 
-Systems architecture and emergent complexity, LLM agent orchestration, compiler design, performance optimization at scale, low-level systems programming, and security.
-
----
-
-*Dependencies are technical debt. Complexity is justified only when it enables emergent capabilities. Production is the only environment that teaches truth.*
-
----
-
-**Contact:** [GitHub](https://github.com/Trafexofive) · lamkadmi.misc@gmail.com  
-Open to SWE roles, systems-level projects, and interesting hackathons.
+lamkadmi.misc@gmail.com. Open to systems programming roles, interesting projects and hackathons.
