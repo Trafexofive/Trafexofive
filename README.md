@@ -1,6 +1,6 @@
 # CleverLord
 
-**Systems programmer. I write the layer underneath: languages, terminal engines, agent runtimes, and the servers they run on.**
+**Systems programmer and infra builder. I write the layer underneath: languages, terminal engines, agent runtimes, and the stacks they run on.**
 
 Mohamed Ali Lamkadmi, solo indie dev. Mostly C, C++ and Python, on Arch and bare metal.
 
@@ -21,7 +21,20 @@ Lexer, parser, type checker and a virtual machine. You just have to write your o
 **DeepSearchStack**: self-hosted search in Python and Go.<br>
 It asks many sources at once, fuses the rankings, reads the pages and answers with citations, all as separate services on one machine.
 
-I'm polishing these for release one by one. Each gets a link here when a fresh clone builds and runs.
+**[atelier](https://github.com/Trafexofive/open-design-infra)**: a self-hosted infinite canvas for design work, with an agent that can use it.<br>
+Python standard library and plain JavaScript, no framework and no build step. Every change is an event in SQLite, so the UI, the agent and curl all speak the same API.
+
+I'm polishing the rest for release one by one. Each gets a link here when a fresh clone builds and runs.
+
+## Infrastructure
+
+I build my own stacks and automate them until they're boring.
+
+- **One Makefile to run it all.** Mine finds every compose stack in the repository, then builds, starts, checks and backs them up with the same few commands.
+- **Small services, plain HTTP.** My core platform is 16 containers. Each one builds and runs alone, and can be swapped without touching the rest.
+- **Config is data.** Agents, tools and workflows are YAML files, not code.
+- **Bare metal first.** Docker and Compose where isolation helps, systemd where it doesn't.
+- **A new machine is one command.** My desktop and shell setup is a repository with its own tests.
 
 ## In production
 
@@ -41,7 +54,6 @@ Want to script them? **[apify-recipes](https://github.com/Trafexofive/apify-reci
 
 - **From scratch when it teaches me something**, off the shelf when it doesn't.
 - **One layer below.** I want to know what the thing under my code is doing.
-- **Self-hosted.** My own servers, with the config in version control.
 - **Measured.** I publish the numbers, including the bad ones.
 
 The long-term plan is a game studio.
